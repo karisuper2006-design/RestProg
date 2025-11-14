@@ -1,0 +1,11 @@
+E:\rest\src\RestMini.Domain\bin\Debug\net10.0\RestMini.Domain.deps.json
+E:\rest\src\RestMini.Domain\bin\Debug\net10.0\RestMini.Domain.dll
+E:\rest\src\RestMini.Domain\bin\Debug\net10.0\RestMini.Domain.pdb
+E:\rest\src\RestMini.Domain\obj\Debug\net10.0\RestMini.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\rest\src\RestMini.Domain\obj\Debug\net10.0\RestMini.Domain.AssemblyInfoInputs.cache
+E:\rest\src\RestMini.Domain\obj\Debug\net10.0\RestMini.Domain.AssemblyInfo.cs
+E:\rest\src\RestMini.Domain\obj\Debug\net10.0\RestMini.Domain.csproj.CoreCompileInputs.cache
+E:\rest\src\RestMini.Domain\obj\Debug\net10.0\RestMini.Domain.dll
+E:\rest\src\RestMini.Domain\obj\Debug\net10.0\refint\RestMini.Domain.dll
+E:\rest\src\RestMini.Domain\obj\Debug\net10.0\RestMini.Domain.pdb
+E:\rest\src\RestMini.Domain\obj\Debug\net10.0\ref\RestMini.Domain.dll

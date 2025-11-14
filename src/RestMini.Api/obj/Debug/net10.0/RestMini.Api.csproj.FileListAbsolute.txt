@@ -1,0 +1,8 @@
+E:\rest\src\RestMini.Api\obj\Debug\net10.0\RestMini.Api.csproj.AssemblyReference.cache
+E:\rest\src\RestMini.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+E:\rest\src\RestMini.Api\obj\Debug\net10.0\RestMini.Api.GeneratedMSBuildEditorConfig.editorconfig
+E:\rest\src\RestMini.Api\obj\Debug\net10.0\RestMini.Api.AssemblyInfoInputs.cache
+E:\rest\src\RestMini.Api\obj\Debug\net10.0\RestMini.Api.AssemblyInfo.cs
+E:\rest\src\RestMini.Api\obj\Debug\net10.0\RestMini.Api.csproj.CoreCompileInputs.cache
+E:\rest\src\RestMini.Api\obj\Debug\net10.0\RestMini.Api.MvcApplicationPartsAssemblyInfo.cs
+E:\rest\src\RestMini.Api\obj\Debug\net10.0\RestMini.Api.MvcApplicationPartsAssemblyInfo.cache

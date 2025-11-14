@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\rest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|e:\\rest\\src\\restmini.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|solutionrelative:src\\restmini.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|e:\\rest\\src\\restmini.infrastructure\\repositories\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|solutionrelative:src\\restmini.infrastructure\\repositories\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|e:\\rest\\src\\restmini.infrastructure\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|solutionrelative:src\\restmini.infrastructure\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|e:\\rest\\src\\restmini.infrastructure\\dependencyinjection\\infrastructureservicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|solutionrelative:src\\restmini.infrastructure\\dependencyinjection\\infrastructureservicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|e:\\rest\\src\\restmini.infrastructure\\data\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|solutionrelative:src\\restmini.infrastructure\\data\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|e:\\rest\\src\\restmini.infrastructure\\data\\databaseoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|solutionrelative:src\\restmini.infrastructure\\data\\databaseoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|e:\\rest\\src\\restmini.infrastructure\\data\\isqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23868652-0222-48D6-B75C-77C12DF320A6}|src\\RestMini.Infrastructure\\RestMini.Infrastructure.csproj|solutionrelative:src\\restmini.infrastructure\\data\\isqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C044F4C4-28B3-42D8-8F5C-103BC3FF8650}|src\\RestMini.Domain\\RestMini.Domain.csproj|e:\\rest\\src\\restmini.domain\\valueobjects\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C044F4C4-28B3-42D8-8F5C-103BC3FF8650}|src\\RestMini.Domain\\RestMini.Domain.csproj|solutionrelative:src\\restmini.domain\\valueobjects\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C044F4C4-28B3-42D8-8F5C-103BC3FF8650}|src\\RestMini.Domain\\RestMini.Domain.csproj|e:\\rest\\src\\restmini.domain\\valueobjects\\daterange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C044F4C4-28B3-42D8-8F5C-103BC3FF8650}|src\\RestMini.Domain\\RestMini.Domain.csproj|solutionrelative:src\\restmini.domain\\valueobjects\\daterange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C044F4C4-28B3-42D8-8F5C-103BC3FF8650}|src\\RestMini.Domain\\RestMini.Domain.csproj|e:\\rest\\src\\restmini.domain\\valueobjects\\orderreportrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C044F4C4-28B3-42D8-8F5C-103BC3FF8650}|src\\RestMini.Domain\\RestMini.Domain.csproj|solutionrelative:src\\restmini.domain\\valueobjects\\orderreportrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C044F4C4-28B3-42D8-8F5C-103BC3FF8650}|src\\RestMini.Domain\\RestMini.Domain.csproj|e:\\rest\\src\\restmini.domain\\restmini.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C044F4C4-28B3-42D8-8F5C-103BC3FF8650}|src\\RestMini.Domain\\RestMini.Domain.csproj|solutionrelative:src\\restmini.domain\\restmini.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E581A85-5D23-4CAB-AC51-603866B40C42}|src\\RestMini.Application\\RestMini.Application.csproj|e:\\rest\\src\\restmini.application\\restmini.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6E581A85-5D23-4CAB-AC51-603866B40C42}|src\\RestMini.Application\\RestMini.Application.csproj|solutionrelative:src\\restmini.application\\restmini.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Infrastructure\\Class1.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "src\\RestMini.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:57:04.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportRepository.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Infrastructure\\Repositories\\ReportRepository.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Infrastructure\\Repositories\\ReportRepository.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Infrastructure\\Repositories\\ReportRepository.cs",
+              "RelativeToolTip": "src\\RestMini.Infrastructure\\Repositories\\ReportRepository.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:57:15.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Infrastructure\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Infrastructure\\Repositories\\ClientRepository.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Infrastructure\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "src\\RestMini.Infrastructure\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:57:04.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InfrastructureServiceCollectionExtensions.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Infrastructure\\DependencyInjection\\InfrastructureServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Infrastructure\\DependencyInjection\\InfrastructureServiceCollectionExtensions.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Infrastructure\\DependencyInjection\\InfrastructureServiceCollectionExtensions.cs",
+              "RelativeToolTip": "src\\RestMini.Infrastructure\\DependencyInjection\\InfrastructureServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:57:02.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SqlConnectionFactory.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Infrastructure\\Data\\SqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Infrastructure\\Data\\SqlConnectionFactory.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Infrastructure\\Data\\SqlConnectionFactory.cs",
+              "RelativeToolTip": "src\\RestMini.Infrastructure\\Data\\SqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:56:53.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseOptions.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Infrastructure\\Data\\DatabaseOptions.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Infrastructure\\Data\\DatabaseOptions.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Infrastructure\\Data\\DatabaseOptions.cs",
+              "RelativeToolTip": "src\\RestMini.Infrastructure\\Data\\DatabaseOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:56:50.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISqlConnectionFactory.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Infrastructure\\Data\\ISqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Infrastructure\\Data\\ISqlConnectionFactory.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Infrastructure\\Data\\ISqlConnectionFactory.cs",
+              "RelativeToolTip": "src\\RestMini.Infrastructure\\Data\\ISqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:56:49.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Domain\\ValueObjects\\PagedResult.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Domain\\ValueObjects\\PagedResult.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Domain\\ValueObjects\\PagedResult.cs",
+              "RelativeToolTip": "src\\RestMini.Domain\\ValueObjects\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:56:33.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DateRange.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Domain\\ValueObjects\\DateRange.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Domain\\ValueObjects\\DateRange.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Domain\\ValueObjects\\DateRange.cs*",
+              "RelativeToolTip": "src\\RestMini.Domain\\ValueObjects\\DateRange.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:56:29.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderReportRow.cs",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Domain\\ValueObjects\\OrderReportRow.cs",
+              "RelativeDocumentMoniker": "src\\RestMini.Domain\\ValueObjects\\OrderReportRow.cs",
+              "ToolTip": "E:\\rest\\src\\RestMini.Domain\\ValueObjects\\OrderReportRow.cs*",
+              "RelativeToolTip": "src\\RestMini.Domain\\ValueObjects\\OrderReportRow.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T08:56:23.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RestMini.Domain",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Domain\\RestMini.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\RestMini.Domain\\RestMini.Domain.csproj",
+              "ToolTip": "E:\\rest\\src\\RestMini.Domain\\RestMini.Domain.csproj",
+              "RelativeToolTip": "src\\RestMini.Domain\\RestMini.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T08:56:18.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RestMini.Application",
+              "DocumentMoniker": "E:\\rest\\src\\RestMini.Application\\RestMini.Application.csproj",
+              "RelativeDocumentMoniker": "src\\RestMini.Application\\RestMini.Application.csproj",
+              "ToolTip": "E:\\rest\\src\\RestMini.Application\\RestMini.Application.csproj",
+              "RelativeToolTip": "src\\RestMini.Application\\RestMini.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T08:56:17.289Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

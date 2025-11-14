@@ -1,0 +1,26 @@
+@host = https://localhost:5001
+@apiKey = local-dev-key
+
+### List clients
+GET {{host}}/api/clients?search=alex&page=1&pageSize=10
+X-Api-Key: {{apiKey}}
+
+### Create client
+POST {{host}}/api/clients
+Content-Type: application/json
+X-Api-Key: {{apiKey}}
+
+{
+  "name": "Acme LLC",
+  "email": "sales@acme.local",
+  "phone": "+1-555-1234",
+  "notes": "VIP customer"
+}
+
+### Query orders by client
+GET {{host}}/api/orders?clientId={{last-client-id}}&status=Paid
+X-Api-Key: {{apiKey}}
+
+### Reporting by month
+GET {{host}}/api/reports/orders/summary?groupBy=Month&from=2025-01-01&to=2025-12-31
+X-Api-Key: {{apiKey}}

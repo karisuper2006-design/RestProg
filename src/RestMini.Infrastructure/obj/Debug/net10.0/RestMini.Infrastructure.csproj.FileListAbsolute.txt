@@ -1,0 +1,15 @@
+E:\rest\src\RestMini.Infrastructure\bin\Debug\net10.0\RestMini.Infrastructure.deps.json
+E:\rest\src\RestMini.Infrastructure\bin\Debug\net10.0\RestMini.Infrastructure.dll
+E:\rest\src\RestMini.Infrastructure\bin\Debug\net10.0\RestMini.Infrastructure.pdb
+E:\rest\src\RestMini.Infrastructure\bin\Debug\net10.0\RestMini.Domain.dll
+E:\rest\src\RestMini.Infrastructure\bin\Debug\net10.0\RestMini.Domain.pdb
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\RestMini.Infrastructure.csproj.AssemblyReference.cache
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\RestMini.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\RestMini.Infrastructure.AssemblyInfoInputs.cache
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\RestMini.Infrastructure.AssemblyInfo.cs
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\RestMini.Infrastructure.csproj.CoreCompileInputs.cache
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\RestMini.262C1C6B.Up2Date
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\RestMini.Infrastructure.dll
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\refint\RestMini.Infrastructure.dll
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\RestMini.Infrastructure.pdb
+E:\rest\src\RestMini.Infrastructure\obj\Debug\net10.0\ref\RestMini.Infrastructure.dll
